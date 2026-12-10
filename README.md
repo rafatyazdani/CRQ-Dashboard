@@ -19,14 +19,14 @@ Run these in **two separate PowerShell terminals** each time you want to use the
 
 **Terminal 1 — Backend (FastAPI)**
 ```powershell
-cd C:\Users\rafat.yazdani\CRQ\backend
+cd backend
 .venv\Scripts\Activate.ps1
 uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ```
 
 **Terminal 2 — Frontend (React)**
 ```powershell
-cd C:\Users\rafat.yazdani\CRQ\frontend
+cd frontend
 npm run dev
 ```
 
@@ -85,7 +85,7 @@ Change this to something secret before sharing the app externally.
 With the backend virtual environment active:
 
 ```powershell
-cd C:\Users\rafat.yazdani\CRQ\backend
+cd backend
 .venv\Scripts\Activate.ps1
 python -m pytest tests/ -v
 ```
@@ -133,3 +133,20 @@ ALE            = LEF  × Loss Magnitude
 
 Each scenario runs **10,000 Monte Carlo simulations** using PERT (Beta) distributions
 for TEF, DIFF, VULN, and Loss Magnitude inputs.
+
+---
+
+## Related artifacts in the portfolio
+
+- This is the **consultant-operated, client-facing production application**. The **open-source analytical foundation** — Jupyter notebooks walking through the FAIR loss model, scenario analysis, and control ROI math — lives at [`cyber-risk-quantification`](https://github.com/rafatyazdani/cyber-risk-quantification).
+- For **single-page board view** of cyber risk (no backend needed) see [`cyber-risk-dashboard`](https://github.com/rafatyazdani/cyber-risk-dashboard).
+- For **FinTech-segment-specific** risk quantification (DORA, PSR APP, PSD2 modelling) see [`fintech-security-dashboard`](https://github.com/rafatyazdani/fintech-security-dashboard).
+- Methodology source: **CRQ-F Framework** Phase 1 (Input Calibration), Phase 2 (Control ROI), Phase 5 (Board Risk P&L).
+
+---
+
+**Built by Rafat Yazdani** — CPA · CISSP · CISA · CCSK · AWS Certified
+Security Strategy & Cyber Risk Quantification — Accenture Security
+
+> Methodology backbone: **CRQ-F Framework** (Cyber Risk Quantification — Financial).
+> Portfolio overview: [github.com/rafatyazdani](https://github.com/rafatyazdani) — Methodology · Quantification math · Consulting products · Governance & maturity · Operations · Board output.

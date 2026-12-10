@@ -1,7 +1,30 @@
-﻿node_modules/
-  frontend/node_modules/
-  .env
-  *.log
-  dist/
-  build/
-  .DS_Store
+# Secrets / local config
+.env
+backend/.env
+*.log
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated reports (cached Monte Carlo output)
+backend/reports/
+
+# Editor / tooling
+.claude/
+.vscode/
+.idea/
+
+# OS cruft
+.DS_Store
+Thumbs.db
